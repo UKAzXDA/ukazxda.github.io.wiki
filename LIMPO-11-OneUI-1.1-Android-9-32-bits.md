@@ -1,4 +1,4 @@
-********## Instalação
+## Instalação
 - Certifique-se de ter o **TWRP** instalado.
 - Você pode instalar a ROM com vendor ou sem vendor.
 - Baixe **LIMPO-11B4.zip**
@@ -17,16 +17,16 @@ esta salvo em seu **EFS** e te entregara
 já configurado a **ROM** nativamente.
 
 ## Operadores disponíveis:
-**CHL, XID, BNG, GLB, INS, KSA, NPL, SLK, TUR,**
-**XFA, XSG, ZTO, SMA, XTC, INU, BVO, CHO, CHP,**
-**CHQ, COO, DOO, TPA, CPA, CRC, CTI, CTU, PGU,**
-**ACR, AFG, AFR, BTC, CAM, DKR, ECT, EGY, KTC,**
-**LAO, LUC, LYS, MID, MWD, MYM, NZC, PAK, SIN,**
-**SKC, STH, THL, THR, TKD, TMC, TUN, VFJ, WTL,**
-**XFE, XFV, XME, XSA, XSG, XSP, XXV, ALE, ARO,**
-**CHK, EON, MXO, PCW, PEO, TCO, TTT, UYO, ETL,**
-**ROM, ORX, TPH, XEH, BGL, VER, SEB, ERO, EUR,**
-**CHN e DCM.**
+CHL, XID, BNG, GLB, INS, KSA, NPL, SLK, TUR,
+XFA, XSG, ZTO, SMA, XTC, INU, BVO, CHO, CHP,
+CHQ, COO, DOO, TPA, CPA, CRC, CTI, CTU, PGU,
+ACR, AFG, AFR, BTC, CAM, DKR, ECT, EGY, KTC,
+LAO, LUC, LYS, MID, MWD, MYM, NZC, PAK, SIN,
+SKC, STH, THL, THR, TKD, TMC, TUN, VFJ, WTL,
+XFE, XFV, XME, XSA, XSG, XSP, XXV, ALE, ARO,
+CHK, EON, MXO, PCW, PEO, TCO, TTT, UYO, ETL,
+ROM, ORX, TPH, XEH, BGL, VER, SEB, ERO, EUR,
+CHN e DCM.
 
 Se sua operadora não estiver na lista,
 não se preocupe, A operador **XID**
