@@ -35,7 +35,7 @@ entrará como opcional.
 ## Kernel:
 O kernel nativamente é chamado de cronoskernel_v5.0,
 Mas não se engane! ele basicamente é kernel helios_v3.1 só que com o gerenciador do cronoskernel_v5.0,
-Com isso agora helios_3.1 possui flash frontal e com mesmo despenho e potencial.
+Com isso agora helios_3.1 possui flash frontal funcionando, e com mesmo despenho e potencial.
 isso não é um mod, E sim uma técnica desenvolvida por UKAz-XDA.
 
 ## Código fonte:
