@@ -1,5 +1,5 @@
 ## Dispositivos compatíveis:
-**Galaxy j7 prime**
+**Galaxy j7 prime** //
 **G610M, G610F, G610Y, G610L, G610K e G610S**
 
 ## Instalação
