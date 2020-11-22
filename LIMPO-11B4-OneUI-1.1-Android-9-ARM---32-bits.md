@@ -1,3 +1,7 @@
+## Dispositivos compatíveis:
+**Galaxy j7 prime**
+**G610M, G610F, G610Y, G610L, G610K e G610S**
+
 ## Instalação
 - Certifique-se de ter o **TWRP** instalado.
 - Você pode instalar a ROM com vendor ou sem vendor.
