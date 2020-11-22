@@ -38,13 +38,13 @@ entrará como opcional.
 
 ## Kernel:
 O **kernel** nativamente é chamado de **Cronoskernel_v5.0**,
-Mas não se engane! ele basicamente é **kernel helios_v3.1** só que com o gerenciador do **cronoskernel_v5.0**,
+Mas não se engane! ele é **kernel helios_v3.1** só que com o gerenciador do **cronoskernel_v5.0**,
 Com isso agora **Kernel helios_3.1** possui flash frontal funcionando, e com mesmo despenho e potencial.
-Isso **não** é um mod, E sim uma técnica desenvolvida por UKAz-XDA.
+Isso **não** é um mod, E sim desenvolvida por UKAz-XDA.
 
 ## Código fonte:
 **Used system:** G611FF/G611F/G611M-B8, B3
 **OS ROM version:** 9.x Pie
 **ROM Kernel:** Linux 3.10.X
 **ROM firmware required:** Oreo[G610]
-System Protegido.
+**System Protegido.**
